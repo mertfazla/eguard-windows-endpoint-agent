@@ -1,10 +1,12 @@
 # E-Guard | Windows Endpoint Management and Audit
 
+[Türkçe](README.tr.md) · **English**
+
 E-Guard gives IT teams one place to enroll Windows computers, apply access policies and review device activity. A local agent records events and applies rules on each endpoint. The web console turns those records into device-level audit trails.
 
 **My role** · I developed E-Guard end to end, including the Windows agent, ASP.NET Core API, SQLite and SQL Server data layers, and Next.js management console. I built the workflows for licensing, enrollment, policy management, activity collection and reporting.
 
-[Screenshot gallery](screenshots.md) · [Architecture and technical case study](technical-case-study.md) · [Product website](https://www.epromguard.com/en) · [Türkçe](README.tr.md)
+[Screenshot gallery](screenshots.md) · [Architecture and technical case study](technical-case-study.md) · [Product website](https://www.epromguard.com/en)
 
 ## From warehouse terminal enrollment to audit
 

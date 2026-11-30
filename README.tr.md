@@ -1,10 +1,12 @@
 # E-Guard | Windows Uç Nokta Yönetimi ve Denetimi
 
+**Türkçe** · [English](README.md)
+
 E-Guard, BT ekiplerinin Windows bilgisayarları kaydetmesini, erişim kuralları uygulamasını ve cihaz etkinliğini tek yerden incelemesini sağlar. Windows ajanı kuralları cihazda uygular ve olayları kaydeder. Yönetim konsolu bu kayıtları cihaz bazında gösterir.
 
 **Katkım** · E-Guard’ı Windows ajanından ASP.NET Core API’sine, SQLite ve SQL Server veri katmanlarından Next.js yönetim konsoluna kadar uçtan uca geliştirdim. Lisanslama, cihaz kaydı, politika yönetimi, etkinlik toplama ve raporlama akışlarını kurdum.
 
-[Ekran galerisi](screenshots.tr.md) · [Mimari ve teknik inceleme](technical-case-study.tr.md) · [Ürün sitesi](https://www.epromguard.com/tr) · [English](README.md)
+[Ekran galerisi](screenshots.tr.md) · [Mimari ve teknik inceleme](technical-case-study.tr.md) · [Ürün sitesi](https://www.epromguard.com/tr)
 
 ## Depo terminalinin kaydından denetim raporuna
 
