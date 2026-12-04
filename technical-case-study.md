@@ -50,7 +50,7 @@ The operator can open a device, switch between application and URL event views, 
 
 ### Screen capture and account boundaries
 
-Screen capture has configurable enablement, interval, source and history limit. Upload and review are separate from text log delivery. The web application has account authentication, an OTP sign-in flow, license validation and device approval. E-Guard’s product terms and privacy policy describe corporate administration and the handling of employee activity. The portfolio fixtures contain fictional devices, records and account identifiers. [Vendor privacy policy](https://www.epromguard.com/en/privacy-policy) · [Vendor terms](https://www.epromguard.com/en/terms-of-service)
+Screen capture has configurable enablement, interval, source and history limit. Upload and review are separate from text log delivery. The web application has account authentication, an OTP sign-in flow, license validation and device approval. E-Guard’s product terms and privacy policy describe corporate administration and the handling of employee activity. The gallery uses fictional devices, records and account identifiers. [Vendor privacy policy](https://www.epromguard.com/en/privacy-policy) · [Vendor terms](https://www.epromguard.com/en/terms-of-service)
 
 ### License, maintenance and billing
 
@@ -59,9 +59,3 @@ The console shows license expiry and the approved endpoint count against the dev
 ## Example workflow
 
 A warehouse terminal requests enrollment. IT approves it, assigns it to the warehouse group and reviews the device’s USB and software installation controls. If connectivity drops, the console eventually reflects the stale heartbeat. The agent’s local pending records provide the handoff to the asynchronous sender. When reviewing that terminal’s activity, IT filters the log by date and exports the relevant rows.
-
-## Local validation
-
-The gallery shows the original console and desktop renderer with sample API responses and WebView2 messages. The browser test opened a device’s application log, applied a text filter and verified the rows in the downloaded Excel file. English screen labels and sample names were translated in the local capture. Windows enforcement, live screen capture, real device communications, updates and invoice requests were outside this demonstration.
-
-[Product overview and feature descriptions](https://www.epromguard.com/en) · [Eprom Yazılım product page](https://www.epromyazilim.com/yazilimlarimiz/e-guard)

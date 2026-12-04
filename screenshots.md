@@ -28,4 +28,4 @@ The desktop view shows local access controls and their effective states. It uses
 
 ![E-Guard Windows agent access controls in English](assets/en/agent-access-controls.png)
 
-The web console received sample API responses. The path from inventory to filtered Excel export was exercised in a local browser. [Official product page](https://www.epromguard.com/en)
+[Official product page](https://www.epromguard.com/en)

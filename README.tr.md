@@ -43,8 +43,6 @@ E-Guard, BT ekiplerinin Windows bilgisayarları kaydetmesini, erişim kuralları
 
 ![Depo terminalinin uygulama kayıtlarında tarih aralığı, arama ve Excel aktarımı](assets/console-application-audit.png)
 
-- **Yerelde doğruladığım akış** · Uygulama kaydını stok mutabakatına göre filtreledim. İndirilen Excel’de eşleşen satırın yer aldığını ve elenen kurulum kaydının dışarıda kaldığını kontrol ettim. [Doğrulama ayrıntıları](technical-case-study.tr.md#yerel-doğrulama)
-
 ## Windows ajanı ve yönetim konsolu
 
 - **Windows ajanı** · .NET 8 ve WinForms olayları toplar ve kuralları uygular. WebView2 içindeki React arayüzü cihazın etkinliğini ve politika durumunu gösterir.
@@ -80,4 +78,4 @@ E-Guard, BT ekiplerinin Windows bilgisayarları kaydetmesini, erişim kuralları
 - **Ajan bakımı** · Ajanın durum paneli etkinliği ve erişim kontrollerini gösterir. Sürüm kontrolü ve kurulum paketiyle güncelleme akışı bulunur.
 - **Plan ve fatura talepleri** · Web arayüzünde plan süresi ve cihaz sayısı seçimi, fatura profilleri ve fatura talebi akışı bulunur.
 
-Görsellerdeki cihazlar, politikalar ve etkinlikler kurgusaldır. Merkezi politika ekranı [galeride](screenshots.tr.md) yer alıyor. Yerelde doğrulanan akışlar [teknik incelemede](technical-case-study.tr.md#yerel-doğrulama) açıklanıyor.
+Görsellerdeki cihazlar, politikalar ve etkinlikler kurgusaldır. Merkezi politika ekranı [galeride](screenshots.tr.md) yer alıyor. Cihaz kaydı, politika dağıtımı ve raporlama [teknik incelemede](technical-case-study.tr.md) açıklanıyor.

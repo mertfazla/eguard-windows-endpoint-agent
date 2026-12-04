@@ -43,8 +43,6 @@ The three screens follow one fictional warehouse terminal.
 
 ![Application audit on a warehouse terminal with filtering and Excel export](assets/en/console-application-audit.png)
 
-- **Verified locally** · I filtered the log to the stock reconciliation entry and checked the downloaded workbook. It contained the matching row and excluded the installation entry. [Validation details](technical-case-study.md#local-validation)
-
 ## How the Windows agent and console work together
 
 - **Windows agent** · .NET 8 and WinForms handle activity collection and access decisions. React in WebView2 displays local activity and policy state.
@@ -80,4 +78,4 @@ The three screens follow one fictional warehouse terminal.
 - **Agent maintenance** · The desktop status panel shows activity and controls. The agent includes a version check and installer update flow.
 - **Plan and invoice requests** · The web interface includes plan duration and device-count selection, billing profiles and invoice requests.
 
-The screens use fictional devices, policies and activity. The [gallery](screenshots.md) includes the central policy screen and explains how the English previews were prepared. The [technical case study](technical-case-study.md#local-validation) records what was verified locally.
+The screens use fictional devices, policies and activity. The [gallery](screenshots.md) includes the central policy screen and explains how the English previews were prepared. The [technical case study](technical-case-study.md) describes device enrollment, policy delivery and reporting.

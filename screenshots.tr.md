@@ -28,4 +28,4 @@ Ajan arayüzü cihazda geçerli erişim kontrollerini gösteriyor. Görsel, E-Gu
 
 ![Windows ajanında yerel erişim kuralları](assets/agent-access-controls.png)
 
-Web konsolu örnek API yanıtlarıyla çalıştırıldı. Envanterden cihaz kaydına geçiş ve filtreli Excel aktarımı yerel tarayıcıda doğrulandı. [Resmî ürün sayfası](https://www.epromguard.com/tr)
+[Resmî ürün sayfası](https://www.epromguard.com/tr)

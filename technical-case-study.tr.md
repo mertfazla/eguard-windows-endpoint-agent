@@ -47,9 +47,3 @@ URL takibinde öndeki pencere bağlamı ve desteklenen tarayıcılarda Windows U
 ## Denetim ve raporlama
 
 Yönetici, cihazın envanter kaydından uygulama ve URL geçmişine geçer. Tarih aralığı ve arama ile kayıtları süzer ve sonucu Excel’e alır. Masaüstündeki yerel kayıt ekranları bunlara ek olarak USB, yazdırma ve kurulum engelleri için Excel çıktısı verir.
-
-## Yerel doğrulama
-
-Konsol örnek API verisiyle, masaüstü arayüzü örnek WebView2 mesajlarıyla çalıştırıldı. Envanterden cihazın uygulama kaydına geçiş ve filtreli Excel çıktısı doğrulandı. İngilizce ekran görüntülerinde aynı yerel arayüzün etiketleri ve örnek başlıkları çevrildi. Windows’ta kuralların uygulanması, canlı ekran yakalama, gerçek cihaz iletişimi, güncelleme kurulumu ve fatura akışı bu yerel denemenin dışında kaldı.
-
-[Resmî ürün sayfası](https://www.epromguard.com/tr) · [Gizlilik politikası](https://www.epromguard.com/tr/privacy-policy) · [Kullanım koşulları](https://www.epromguard.com/tr/terms-of-service)
